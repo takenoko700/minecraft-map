@@ -1,5 +1,5 @@
 
-### 説明（About用・1行）
+### 説明
 
 > Minecraft Bedrock（統合版）ワールドをブラウザで閲覧できる、uNmINeD製Webマップ
 
